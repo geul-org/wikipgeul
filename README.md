@@ -105,4 +105,8 @@ Database tests create `sql/wikidata.sql` in a temporary schema through the `PG*`
 
 ## License
 
-Our own work in this repository is dedicated to the public domain under [CC0 1.0](LICENSE). Third-party components keep their own licenses; see [NOTICE](NOTICE). Wikidata dumps are CC0.
+Our work published before the MITNC-1.1 change is dedicated to the public domain under [CC0 1.0](LICENSE). Third-party components keep their own licenses; see [NOTICE](NOTICE). Wikidata dumps are CC0.
+
+## License scope
+
+New original code by park-jun-woo from this revision onward is covered by [MITNC-1.1](LICENSE-MITNC). Existing CC0 dedications and third-party licenses remain unchanged.
